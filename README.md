@@ -28,6 +28,7 @@ The primary criterion for inclusion is that the entry has made a positive impact
 | Title | Date | Link | Author | Reference | Summary |
 |:-----:|:----:|:----:|:------:|:---------:|:--------|
 | PentestGPT: An LLM-empowered Automatic Penetration Testing Tool | 2023-08 | [arXiv:2308.06782](https://arxiv.org/abs/2308.06782) | Gelei Deng, Yi Liu, Víctor Mayoral-Vilches, Peng Liu, Yuekang Li, Yuan Xu, Tianwei Zhang, Yang Liu, Martin Pinzger, Stefan Rass | — | PentestGPT, which leverages large language models (LLMs) for the decomposition, reasoning, and automated execution of penetration testing tasks, stands as a representative example of how LLMs can empower penetration testing. |
+| Cloudflare Blog: Trapping misbehaving bots in an AI Labyrinth | 2025-3-19 | [blog](https://blog.cloudflare.com/ai-labyrinth/) | Reid Tatoris, Harsh Saxena, Luis Miglietti | — | AI Labyrinth — a new mitigation approach that uses AI-generated content to slow down, confuse, and waste the resources of AI Crawlers and other bots that don’t respect “no crawl” directives. When you opt in, Cloudflare will automatically deploy an AI-generated set of linked pages when we detect inappropriate bot activity, without the need for customers to create any custom rules. |
 
 ## Projects
 
