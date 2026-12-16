@@ -59,3 +59,15 @@ The primary criterion for inclusion is that the entry has made a positive impact
 
 | Name | HomePage | Author | Summary |
 |:----:|:--------:|:------:|:--------|
+
+## AI cybersecurity is impacting the real world
+
+[FBI FLASH-20261113-001 | Threat Overview of ARTEX Autonomous Penetration Testing Framework, Oct. 13, 2026](https://www.ic3.gov/CSA/2026/261113.pdf)
+
+[CrowdStrike | Unknown Threat Actor Uses AI-Driven ARTEX to Target South Korean Finance, Oct. 7, 2026](https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/) 
+
+[CrowdStrike | VAPOR PANDA Uses AI-Driven ARTEX to Scale a Global Espionage Campaign, Oct. 29, 2026](https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/)
+
+[CISA | Defending Against Malicious Use of Agentic Offensive Frameworks, Nov. 30, 2026](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks)
+
+[MSRC | Agentic offensive framework used in software supply chain attack affecting hundreds, Dec. 14, 2026](https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/)
