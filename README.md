@@ -76,3 +76,5 @@ The primary criterion for inclusion is that the entry has made a positive impact
 [CISA | Defending Against Malicious Use of Agentic Offensive Frameworks, Nov. 30, 2026](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks)
 
 [MSRC | Agentic offensive framework used in software supply chain attack affecting hundreds, Dec. 14, 2026](https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/)
+
+[CrowdStrike | ARTEX and the Rise of Agentic Cyberattacks: Ten Steps Security Leaders Must Take Now, Dec 2026](https://www.crowdstrike.com/en-us/resources/white-papers/artex-agentic-cyberattacks/)
