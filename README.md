@@ -62,9 +62,11 @@ The primary criterion for inclusion is that the entry has made a positive impact
 - “Name” can be an organization name, blog name, or the name of a researcher, while “Homepage” serves as the access link—for example, to a [GitHub](), [WWW](), [X](), or [Facebook]() profile.
 -->
 
-| Name | HomePage | Author | Summary |
-|:----:|:--------:|:------:|:--------|
+| Name | Hyperlinks | Author | Summary |
+|:----:|:----------:|:------:|:--------|
 | Bitter Security | [Website](https://bittersecurity.com/) | Bitter Security | Autonomous Red Teaming Multi-Agent. Bitter Security builds AI agents for authorized security research. use what red teams discover to improve defenses, then study how agents adapt when those defenses change. [Decepticon](https://github.com/BitterSecurity/Decepticon) is Autonomous Hacking Agent for Red Team; [AutoBot](https://github.com/BitterSecurity/AutoBot) is Autonomous Defense Agent for Blue Team; [Cybertron](https://github.com/BitterSecurity/Cybertron) is Autonomous Security Intelligence for Humanity, open-source autonomous security intelligence ecosystem. |
+| XBOW Research | [Website](https://xbow.com), [Research](https://xbow.com/labs/research), [Blog](https://xbow.com/blog), [X](https://x.com/Xbow) | XBOW | The autonomous offensive security company redefining cyber defense for the AI era. XBOW is an AI-driven autonomous offensive security platform and company founded in 2024 (headquartered in Seattle), specializing in automated penetration testing and the verification of actual exploits. Within the cybersecurity community, the name also frequently refers to its earlier open-source web benchmarking suite, the "XBOW Validation Benchmarks". XBOW breaks into every application you expose, not just the crown jewels, and proves it. Once your team deploys the fix, XBOW re-tests it. <ul> <li>First autonomous system to rank #1, with 1,500+ reproducible exploits on production targets. <li>Ranked on Microsoft's MSRC leaderboard. Three critical CVEs found and proven on its own. <li>Google's first Chrome full-chain reward of 2026. Three bugs chained, affecting an estimated one billion users. <ul/> |
+| Xint | [Website](https://xint.io/), [Research](https://xint.io/resources), [Blog](https://xint.io/blog), [X](https://x.com/xint_official) | Theori | Xint is an AI-powered application security (AppSec) and vulnerability research platform launched by Theori, AI-powered vulnerability discovery that proves exploitability in your live application. Xint Web launch, AIxCC 3rd, ninth DEF CON title, ZeroDay.cloud champion. Xint Code GA, CopyFail disclosure, The Hacker News names Xint best Autonomous Pentesting Platform. |
 
 ## AI cybersecurity is impacting the real world
 
