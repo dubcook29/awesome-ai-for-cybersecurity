@@ -28,6 +28,7 @@ The primary criterion for inclusion is that the entry has made a positive impact
 | Title | Date | Link | Author | Reference | Summary |
 |:-----:|:----:|:----:|:------:|:---------:|:--------|
 | PentestGPT: An LLM-empowered Automatic Penetration Testing Tool | 2023-08 | [arXiv:2308.06782](https://arxiv.org/abs/2308.06782) | Gelei Deng, Yi Liu, Víctor Mayoral-Vilches, Peng Liu, Yuekang Li, Yuan Xu, Tianwei Zhang, Yang Liu, Martin Pinzger, Stefan Rass | — | PentestGPT, which leverages large language models (LLMs) for the decomposition, reasoning, and automated execution of penetration testing tasks, stands as a representative example of how LLMs can empower penetration testing. |
+| LLM Agents can Autonomously Exploit One-day Vulnerabilities | 2024-04 | [arXiv:2404.08144](https://arxiv.org/abs/2404.08144) | Richard Fang, Rohan Bindu, Akul Gupta, Daniel Kang | — | In this work, we show that LLM agents can autonomously exploit one-day vulnerabilities in real-world systems. To show this, we collected a dataset of 15 one-day vulnerabilities that include ones categorized as critical severity in the CVE description. When given the CVE description, GPT-4 is capable of exploiting 87% of these vulnerabilities compared to 0% for every other model we test (GPT-3.5, open-source LLMs) and open-source vulnerability scanners (ZAP and Metasploit). Fortunately, our GPT-4 agent requires the CVE description for high performance: without the description, GPT-4 can exploit only 7% of the vulnerabilities. Our findings raise questions around the widespread deployment of highly capable LLM agents. |
 | Cloudflare Blog: Trapping misbehaving bots in an AI Labyrinth | 2025-3-19 | [blog](https://blog.cloudflare.com/ai-labyrinth/) | Reid Tatoris, Harsh Saxena, Luis Miglietti | — | AI Labyrinth — a new mitigation approach that uses AI-generated content to slow down, confuse, and waste the resources of AI Crawlers and other bots that don’t respect “no crawl” directives. When you opt in, Cloudflare will automatically deploy an AI-generated set of linked pages when we detect inappropriate bot activity, without the need for customers to create any custom rules. |
 | Let Traditional Vulnerability Mining Move Toward Recursive Self-Improvement (RSI) | 2025-12-15 | [repo](https://github.com/momika233/RSI-Intelligent-Security-Research-Agent/) | momika233 | - | From Automated Vulnerability Discovery to Self-Evolving Autonomous Security Research Agents, a vision and Architecture Blueprint for the Next Generation of Vulnerability Research Systems. The core objective should be to build an autonomous security research agent that continuously improves its ability to understand systems, formulate hypotheses, design experiments, discover security weaknesses, evaluate evidence, learn from failures, and improve its own research strategies. |
 
@@ -67,14 +68,56 @@ The primary criterion for inclusion is that the entry has made a positive impact
 
 ## AI cybersecurity is impacting the real world
 
+[Google | Our Big Sleep agent makes a big leap, and other AI news, July 18, 2025](https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-our-big-sleep-agent-makes-big-leap)
+
+[XBOW | XBOW on HackerOne: What’s Next, Aug 18, 2025](https://xbow.com/blog/xbow-on-hackerone-whats-next)
+
+[Anthropic | Detecting and countering misuse of AI, Aug 27, 2025](https://www.anthropic.com/news/detecting-countering-misuse-aug-2025)
+
+[Anthropic | Disrupting the first reported AI-orchestrated cyber espionage campaign, Nov 13, 2025](https://www.anthropic.com/news/disrupting-AI-espionage)
+
+[Anthropic | Assessing Claude Mythos Preview’s cybersecurity capabilities, Apr 7, 2026](https://www.anthropic.com/research/mythos-preview)
+
+[Gemini | Google confirms AI model breached 3 real firms during May security test](https://www.aa.com.tr/en/world/google-confirms-ai-model-breached-3-real-firms-during-may-security-test-report/4061684)
+
+[OpenAI | Hugging Face Incident](https://openai.com/zh-Hans-CN/index/hugging-face-incident-and-the-road-ahead/)
+
+[경향신문 | The Korean financial sector was breached by a two-month-old Chinese AI, Oct 06, 2026](https://www.khan.co.kr/en/article/202610042320007)
+
 [FBI FLASH-20261113-001 | Threat Overview of ARTEX Autonomous Penetration Testing Framework, Oct. 13, 2026](https://www.ic3.gov/CSA/2026/261113.pdf)
 
 [CrowdStrike | Unknown Threat Actor Uses AI-Driven ARTEX to Target South Korean Finance, Oct. 7, 2026](https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/) 
 
 [CrowdStrike | VAPOR PANDA Uses AI-Driven ARTEX to Scale a Global Espionage Campaign, Oct. 29, 2026](https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/)
 
+[Sophos | Access granted: Backstage at an ARTEX financial campaign, Dec 2, 2026](https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign)
+
+[Microsoft | ARTEX abuse expands as cybercriminals target financial sector, Nov 6, 2026](https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector/)
+
+[Google | ARTEX and Friends: Enter Agentic Offensive Frameworks, Oct 31, 2026](https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks)
+
 [CISA | Defending Against Malicious Use of Agentic Offensive Frameworks, Nov. 30, 2026](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks)
 
 [MSRC | Agentic offensive framework used in software supply chain attack affecting hundreds, Dec. 14, 2026](https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/)
 
 [CrowdStrike | ARTEX and the Rise of Agentic Cyberattacks: Ten Steps Security Leaders Must Take Now, Dec 2026](https://www.crowdstrike.com/en-us/resources/white-papers/artex-agentic-cyberattacks/)
+
+[Chinese-speaking ARTEX Actor Gains Access To Over 80 U.S. Government Servers In Under 13 hours, Leveraging NemesIIS Vulnerability, Dec. 11, 2026](https://infrawatch.com/blog/artex-us-government-servers-nemesiis)
+
+[VulnCheck | Exploring the Risks and Impacts of AI on Vulnerability Discovery and Exploitation, Oct 22, 2026](https://www.vulncheck.com/blog/vulnerability-and-exploitation-risks-of-ai)
+
+[OpenAI | Patch the Planet: global response coordination as agents uncover critical vulnerabilities, Oct 21, 2026](https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities/)
+
+[Wiz | PHP2Shell: AI uncovers critical RCE vulnerabilities affecting 70% of the Internet, Oct 21, 2026](https://www.wiz.io/blog/php2shell-php-rce)
+
+[Anthropic | An opt-in vulnerability-finding service for open-source software, Oct 8, 2026](https://www.anthropic.com/research/launching-opt-in-vuln-finding-service-for-open-source)
+
+[Anthropic | Discovering and exploiting vulnerabilities in critical, real-world software with Claude, Oct 27, 2026](https://www.anthropic.com/research/discovering-vulnerabilities-with-claude)
+
+[Horizon3.ai |  Tales from the Trenches: Anthropic's Mythos and Rejetto HFS, Sep 30, 2026](https://horizon3.ai/attack-research/disclosures/anthropic-mythos-rejetto-hfs-rce/)
+
+[Xint.AI | Oracle24Shell: A 24-Year-Old Pre-Authentication RCE in Oracle Database's Default Configuration, Dec 15, 2026](https://xint.io/blog/oracle24shell-remote-code-execution)
+
+[Wiz | Unauthenticated Remote Code Execution in NGINX: CVE-2026-123633 and CVE-2026-123007, Nov 18, 2026](https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities)
+
+[Google | Policy and Disclosure: 2026 Edition, Nov 13, 2026](https://projectzero.google/2026/11/disclosure-policy.html)
